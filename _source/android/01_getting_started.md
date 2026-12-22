@@ -82,6 +82,8 @@ class MainActivity : HotwireActivity() {
 }
 ```
 
+`applyDefaultImeWindowInsets()` keeps the keyboard from covering your pages. Starting in version `1.5.0`, it makes room for the system navigation bar too. If you want your pages to run to the bottom edge of the screen, leave it out and handle the window insets yourself.
+
 ## Run!
 
 Click Run → Run 'app' to launch the app in the emulator. You should see the following screen in the emulator:

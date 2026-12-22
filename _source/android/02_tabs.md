@@ -124,6 +124,8 @@ bottomNavigationController.setOnTabSelectedListener { index, tab ->
 }
 ```
 
+Starting in version `1.5.0`, the tab the user left opens again when Android restores your app, instead of `selectedTabIndex`. To always open `selectedTabIndex`, set `isSaveEnabled = false` on the `BottomNavigationView` before you call `load()`.
+
 ## Lazy loading
 
 Each tab performs a web visit for its start location. If loading every tab up front is too expensive, opt into lazy loading by passing `lazyLoadTabs = true` to the controller. A lazily loaded tab doesn't visit its start location until the user first selects it. The initially selected tab always loads right away.
