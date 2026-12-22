@@ -151,6 +151,8 @@ If you're using Ruby on Rails, the [turbo-rails](https://github.com/hotwired/tur
 
 The iOS and Android frameworks (starting in version `1.2.0`) automatically support these historical location urls.
 
+**(Android Only)** After a form submission in a modal, `resume_or_redirect_to` also reloads the screen under the modal. Both screens share one web view, and Turbo clears its cached pages when a form is submitted.
+
 ## Route Decision Handlers
 
 By default, all external urls outside of your app's domain open externally. The specific behavior can be customized, though. Out-of-the-box, Hotwire Native registers these route decision handlers to control how urls are routed:
