@@ -303,6 +303,7 @@
 bottomNavigationController<span class="token punctuation">.</span><span class="token function">setOnTabSelectedListener</span> <span class="token punctuation">{</span> index<span class="token punctuation">,</span> tab <span class="token operator">-></span>
     <span class="token comment">// ...</span>
 <span class="token punctuation">}</span></code></pre>
+<p>Starting in version <code>1.5.0</code>, the tab the user left opens again when Android restores your app, instead of <code>selectedTabIndex</code>. To always open <code>selectedTabIndex</code>, set <code>isSaveEnabled = false</code> on the <code>BottomNavigationView</code> before you call <code>load()</code>.</p>
 <h2 id="lazy-loading" tabindex="-1"><a class="anchor" href="#lazy-loading">﹟</a> Lazy loading</h2>
 <p>Each tab performs a web visit for its start location. If loading every tab up front is too expensive, opt into lazy loading by passing <code>lazyLoadTabs = true</code> to the controller. A lazily loaded tab doesn’t visit its start location until the user first selects it. The initially selected tab always loads right away.</p>
 <pre class="language-kotlin"><code class="language-kotlin"><span class="token function">HotwireBottomNavigationController</span><span class="token punctuation">(</span>
